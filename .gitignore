@@ -1,0 +1,43 @@
+# Secrets, runtime configs & personal data (NEVER commit)
+windows-host/config.json
+windows-host/**/config.json
+*.env
+.env.*
+*.key
+*.pem
+*.jks
+*.keystore
+
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+windows-host/build/
+windows-host/dist/
+windows-host/*.spec
+windows-host/*.log
+windows-host/velvetdesk.ico
+*.exe
+
+# Node, Vite & Capacitor build artifacts
+mobile-app/node_modules/
+mobile-app/dist/
+mobile-app/.vite/
+mobile-app/android/.gradle/
+mobile-app/android/build/
+mobile-app/android/app/build/
+mobile-app/android/local.properties
+mobile-app/android/capacitor.settings.gradle
+mobile-app/android/capacitor-cordova-android-plugins/
+mobile-app/android/app/src/main/assets/public/
+mobile-app/android/app/src/main/assets/capacitor.config.json
+mobile-app/android/app/src/main/assets/capacitor.plugins.json
+*.apk
+*.aab
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

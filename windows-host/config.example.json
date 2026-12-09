@@ -1,0 +1,67 @@
+{
+  "host": "0.0.0.0",
+  "port": 8765,
+  "pin": "",
+  "ai": {
+    "enabled": false,
+    "groqApiKey": "",
+    "model": "openai/gpt-oss-120b",
+    "voiceWakeup": true,
+    "readAloud": true,
+    "wakeWords": "hey hydro, hi hydro, hydro",
+    "wakeSensitivity": "balanced"
+  },
+  "autoAdb": true,
+  "customShortcuts": {},
+  "apps": {
+    "chrome": {
+      "label": "Chrome",
+      "path": "chrome.exe",
+      "args": [],
+      "url": "",
+      "process_names": ["chrome.exe"]
+    },
+    "terminal": {
+      "label": "Terminal",
+      "path": "wt.exe",
+      "args": [],
+      "url": "",
+      "process_names": ["windowsterminal.exe", "wt.exe", "cmd.exe", "powershell.exe"]
+    },
+    "antigravity": {
+      "label": "Antigravity",
+      "path": "%LOCALAPPDATA%\\Programs\\Antigravity\\Antigravity.exe",
+      "args": [],
+      "url": "",
+      "process_names": ["antigravity.exe"]
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "path": "whatsapp:",
+      "args": [],
+      "url": "whatsapp:",
+      "process_names": ["whatsapp.exe", "whatsapp.root.exe"]
+    },
+    "brave": {
+      "label": "Brave",
+      "path": "brave.exe",
+      "args": [],
+      "url": "",
+      "process_names": ["brave.exe"]
+    },
+    "gemini": {
+      "label": "Gemini",
+      "path": "",
+      "args": [],
+      "url": "https://gemini.google.com",
+      "process_names": []
+    },
+    "kimi": {
+      "label": "Kimi",
+      "path": "",
+      "args": [],
+      "url": "https://kimi.ai",
+      "process_names": []
+    }
+  }
+}
